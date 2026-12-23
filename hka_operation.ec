@@ -124,6 +124,7 @@ int open_sql1_crs()
     "from lbr_operation a ",
     "left join lbr_oper_map_t b on a.group_num = b.group_num ",
     "and a.operation_txt = b.operation_txt ",
+    "and (b.ignore_yn is null or b.ignore_yn != 'Y') ",
     "where b.group_num is null ",
     "and a.group_num < 57 ",
     "and a.group_num not in (select group_num from lbr_group ",
