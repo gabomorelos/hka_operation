@@ -20,6 +20,9 @@
      Revisions:
      04/07/2005	pjb	Removed section reporting us_uslgm_lnk row removals. COmment
    -------------------------------------------------------------------------- */
+
+   /* Agregar un comentario*/
+   
 #include <stdio.h>
 #include <stdlib.h>
 #include <fcntl.h>
